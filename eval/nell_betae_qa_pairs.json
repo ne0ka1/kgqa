@@ -1,0 +1,329 @@
+[
+  {
+    "id": 1,
+    "question": "What music genre is listed for concept_musicartist_whitesnake on concept:musicartistgenre?",
+    "gold_entities": [
+      "concept_musicgenre_metal"
+    ]
+  },
+  {
+    "id": 2,
+    "question": "Which music genres are listed for concept_musicartist_the_beatles on concept:musicartistgenre?",
+    "gold_entities": [
+      "concept_musicgenre_classic_rock",
+      "concept_musicgenre_pop",
+      "concept_musicgenre_rock"
+    ]
+  },
+  {
+    "id": 3,
+    "question": "Which musicians are listed for concept_musicartist_the_beatles on concept:musicianinmusicartist_reverse?",
+    "gold_entities": [
+      "concept_musician_george_harrison",
+      "concept_musician_paul",
+      "concept_personeurope_john_lennon"
+    ]
+  },
+  {
+    "id": 4,
+    "question": "Which musician is listed for concept_musicartist_led_zeppelin on concept:musicianinmusicartist_reverse?",
+    "gold_entities": [
+      "concept_musician_john_bonham"
+    ]
+  },
+  {
+    "id": 5,
+    "question": "What latitude and longitude are listed for concept_visualizablething_jotter on concept:latitudelongitude?",
+    "gold_entities": [
+      "52.2166700000000,11.2666700000000"
+    ]
+  },
+  {
+    "id": 6,
+    "question": "Which organizations does concept_journalist_maureen_dowd work for on concept:worksfor?",
+    "gold_entities": [
+      "concept_company_york_times",
+      "concept_musicartist_times",
+      "concept_website_new_york_times"
+    ]
+  },
+  {
+    "id": 7,
+    "question": "Which mammals are listed as mammalsuchasmammal neighbors of concept_mammal_lion?",
+    "gold_entities": [
+      "concept_mammal_bear",
+      "concept_mammal_black_bear",
+      "concept_mammal_bobcat",
+      "concept_mammal_buffalo",
+      "concept_mammal_cheetah",
+      "concept_mammal_coyotes",
+      "concept_mammal_fox",
+      "concept_mammal_leopard",
+      "concept_mammal_wolf"
+    ]
+  },
+  {
+    "id": 8,
+    "question": "Which MLB teams are listed as playing against concept_sportsteam_arizona_diamond_backs on concept:teamplaysagainstteam?",
+    "gold_entities": [
+      "concept_sportsteam_astros",
+      "concept_sportsteam_chicago_cubs",
+      "concept_sportsteam_colorado_rockies",
+      "concept_sportsteam_florida_marlins",
+      "concept_sportsteam_former_san_francisco_giants",
+      "concept_sportsteam_houston_astros",
+      "concept_sportsteam_los_angeles_dodgers",
+      "concept_sportsteam_louisville_cardinals",
+      "concept_sportsteam_new_york_giants",
+      "concept_sportsteam_new_york_mets",
+      "concept_sportsteam_phillies",
+      "concept_sportsteam_red_sox_this_season",
+      "concept_sportsteam_reds",
+      "concept_sportsteam_rockies",
+      "concept_sportsteam_st___louis_cardinals",
+      "concept_sportsteam_tampa_bay_devil_rays",
+      "concept_sportsteam_white_sox",
+      "concept_sportsteam_yankees"
+    ]
+  },
+  {
+    "id": 9,
+    "question": "Which city is concept_stadiumoreventvenue_arizona_diamondbacks in per concept:atlocation?",
+    "gold_entities": [
+      "concept_city_phoenix"
+    ]
+  },
+  {
+    "id": 10,
+    "question": "Who is listed as the wife of concept_politicianus_barack_obama on concept:haswife?",
+    "gold_entities": [
+      "concept_female_michelle_obama"
+    ]
+  },
+  {
+    "id": 11,
+    "question": "Which universities did concept_politicianus_barack_obama graduate from on concept:persongraduatedfromuniversity?",
+    "gold_entities": [
+      "concept_university_harvard",
+      "concept_university_harvard_law",
+      "concept_university_harvard_law_school",
+      "concept_university_law_school"
+    ]
+  },
+  {
+    "id": 12,
+    "question": "Which location is listed as the birthplace of concept_politicianus_barack_obama on concept:personborninlocation?",
+    "gold_entities": [
+      "concept_city_hampshire"
+    ]
+  },
+  {
+    "id": 13,
+    "question": "Which political offices does concept_politicianus_barack_obama hold on concept:politicianusholdsoffice?",
+    "gold_entities": [
+      "concept_jobposition_first_black_president",
+      "concept_politicaloffice_black_president",
+      "concept_politicaloffice_commander",
+      "concept_politicaloffice_president",
+      "concept_politicaloffice_secretary",
+      "concept_politicaloffice_u_s__president",
+      "concept_politicaloffice_united_states_president",
+      "concept_politicaloffice_us_president"
+    ]
+  },
+  {
+    "id": 14,
+    "question": "Which political groups is concept_politicianus_barack_obama a member of on concept:politicianusmemberofpoliticalgroup?",
+    "gold_entities": [
+      "concept_governmentorganization_house",
+      "concept_governmentorganization_the_white_house"
+    ]
+  },
+  {
+    "id": 15,
+    "question": "Which book is listed as created by concept_politicianus_barack_obama on concept:agentcreated?",
+    "gold_entities": [
+      "concept_book_the_audacity_of_hope"
+    ]
+  },
+  {
+    "id": 16,
+    "question": "Which locations does concept_politicianus_barack_obama represent on concept:politicianrepresentslocation?",
+    "gold_entities": [
+      "concept_country_u_s_a_",
+      "concept_country_united_states",
+      "concept_river_state",
+      "concept_stateorprovince_states"
+    ]
+  },
+  {
+    "id": 17,
+    "question": "Which politicians are listed as endorsing concept_politicianus_barack_obama on concept:politicianusendorsedbypoliticianus_reverse?",
+    "gold_entities": [
+      "concept_politician_clinton",
+      "concept_politicianus_biden",
+      "concept_politicianus_bill_clinton",
+      "concept_politicianus_candidate_john_mccain",
+      "concept_politicianus_gore",
+      "concept_politicianus_joe_biden",
+      "concept_politicianus_john_edwards",
+      "concept_politicianus_kennedy",
+      "concept_politicianus_mccain",
+      "concept_politicianus_mr__mccain",
+      "concept_politicianus_nominee_john_mccain",
+      "concept_politicianus_republican_candidate_john_mccain",
+      "concept_politicianus_republican_nominee_john_mccain",
+      "concept_politicianus_republican_presidential_candidate_john_mccain",
+      "concept_politicianus_republican_presidential_nominee_john_mccain",
+      "concept_politicianus_rodham_clinton",
+      "concept_politicianus_sen__hillary_clinton",
+      "concept_politicianus_senator_clinton",
+      "concept_politicianus_senator_hillary_clinton",
+      "concept_politicianus_senator_hillary_rodham_clinton",
+      "concept_politicianus_senator_john_mccain"
+    ]
+  },
+  {
+    "id": 18,
+    "question": "Which politicians did concept_politicianus_barack_obama endorse on concept:politicianusendorsedbypoliticianus?",
+    "gold_entities": [
+      "concept_politician_clinton",
+      "concept_politicianus_al_gore",
+      "concept_politicianus_biden",
+      "concept_politicianus_bush",
+      "concept_politicianus_caroline_kennedy",
+      "concept_politicianus_chris_dodd",
+      "concept_politicianus_george_w__bush",
+      "concept_politicianus_gore",
+      "concept_politicianus_hillary_clinton",
+      "concept_politicianus_joe_biden",
+      "concept_politicianus_john_edwards",
+      "concept_politicianus_kennedy",
+      "concept_politicianus_palin",
+      "concept_politicianus_rodham_clinton",
+      "concept_politicianus_senator_john_mccain"
+    ]
+  },
+  {
+    "id": 19,
+    "question": "Who is listed as the author of concept_book_the_audacity_of_hope on concept:agentcreated (subject side)?",
+    "gold_entities": [
+      "concept_politicianus_barack_obama"
+    ]
+  },
+  {
+    "id": 20,
+    "question": "Which music artist is concept_musician_george_harrison listed under on concept:musicianinmusicartist?",
+    "gold_entities": [
+      "concept_musicartist_beatles",
+      "concept_musicartist_the_beatles"
+    ]
+  },
+  {
+    "id": 21,
+    "question": "Which mammals are listed as mammalsuchasmammal neighbors of concept_mammal_fox?",
+    "gold_entities": [
+      "concept_mammal_bear"
+    ]
+  },
+  {
+    "id": 22,
+    "question": "Which sport does concept_sportsteam_houston_astros play on concept:teamplayssport?",
+    "gold_entities": [
+      "concept_sport_baseball"
+    ]
+  },
+  {
+    "id": 23,
+    "question": "Which league is concept_sportsteam_houston_astros in on concept:teamplaysinleague?",
+    "gold_entities": [
+      "concept_sportsleague_mlb"
+    ]
+  },
+  {
+    "id": 24,
+    "question": "Which rivers are listed for concept_city_new_york on concept:cityliesonriver?",
+    "gold_entities": [
+      "concept_attraction_grand",
+      "concept_river_bronx",
+      "concept_river_east_river",
+      "concept_river_hudson",
+      "concept_river_mohawk",
+      "concept_river_niagara",
+      "concept_river_susquehanna"
+    ]
+  },
+  {
+    "id": 25,
+    "question": "Which music genres are listed for concept_musicartist_zeppelin on concept:musicartistgenre?",
+    "gold_entities": [
+      "concept_musicgenre_album",
+      "concept_musicgenre_blues",
+      "concept_musicgenre_classic_rock",
+      "concept_musicgenre_covers",
+      "concept_musicgenre_favorite_bands",
+      "concept_musicgenre_hard_rock",
+      "concept_musicgenre_heavy_metal",
+      "concept_musicgenre_metal",
+      "concept_musicgenre_performance",
+      "concept_musicgenre_rock",
+      "concept_musicgenre_rock_bands",
+      "concept_musicgenre_rock_music"
+    ]
+  },
+  {
+    "id": 26,
+    "question": "Which teams are listed as playing in concept_city_new_york on concept:teamplaysincity_reverse?",
+    "gold_entities": [
+      "concept_sportsteam_american_academy_of_dramatic_arts",
+      "concept_sportsteam_american_musical_and_dramatic_academy",
+      "concept_sportsteam_baruch_college",
+      "concept_sportsteam_borough_of_manhattan_community_college",
+      "concept_sportsteam_brooklyn_college",
+      "concept_sportsteam_city_college_of_san_francisco",
+      "concept_sportsteam_hofstra_university",
+      "concept_sportsteam_hunter_college",
+      "concept_sportsteam_lehman_college",
+      "concept_sportsteam_new_school_university",
+      "concept_sportsteam_new_york_university",
+      "concept_sportsteam_parsons_school_of_design",
+      "concept_sportsteam_queens_college",
+      "concept_sportsteam_wesleyan_university",
+      "concept_sportsteam_yeshiva_university"
+    ]
+  },
+  {
+    "id": 27,
+    "question": "Which radio stations are listed for concept_city_new_york on concept:radiostationincity_reverse?",
+    "gold_entities": [
+      "concept_radiostation_wabc",
+      "concept_radiostation_wbai",
+      "concept_radiostation_wbai_fm",
+      "concept_radiostation_wcbs_tv",
+      "concept_radiostation_wfan",
+      "concept_radiostation_wjz",
+      "concept_radiostation_wor"
+    ]
+  },
+  {
+    "id": 28,
+    "question": "Who is listed as the husband of concept_female_michelle_obama on concept:haswife (subject side)?",
+    "gold_entities": [
+      "concept_politicianus_barack_obama"
+    ]
+  },
+  {
+    "id": 29,
+    "question": "Which company is concept_ceo_tim_cook CEO of on concept:ceoof?",
+    "gold_entities": [
+      "concept_biotechcompany_apple"
+    ]
+  },
+  {
+    "id": 30,
+    "question": "Which hotel does concept_politicianus_barack_obama control on concept:agentcontrols?",
+    "gold_entities": [
+      "concept_hotel_white"
+    ]
+  }
+]

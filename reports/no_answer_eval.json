@@ -1,0 +1,59 @@
+{
+  "meta": {
+    "timestamp_utc": "2026-05-14T09:28:34.585881+00:00",
+    "kg_root": "/Users/kai/kg/KG_data/NELL-betae",
+    "qa_file": "/Users/kai/kg/eval/hallucinate.json",
+    "llm_backend": "ollama",
+    "llm_model": "llama3.2:3b",
+    "llm_model_env": "gpt-5.4-mini",
+    "ollama_model_env": null,
+    "explorer_backend": "openai",
+    "explorer_model": "gpt-5.4-mini",
+    "explorer_entity_top_k": 32,
+    "explorer_relation_top_k": 12,
+    "explorer_max_triples": 400,
+    "explorer_api_base": "https://api.openai.com/v1",
+    "explorer_ollama_host": "http://127.0.0.1:11434"
+  },
+  "summary": {
+    "count": 1,
+    "pipeline_mean_f1": 1.0,
+    "pipeline_execute_rate": 1.0,
+    "explorer_mean_f1": 0.0,
+    "explorer_enabled": true
+  },
+  "rows": [
+    {
+      "id": 31,
+      "question": "Which company is concept_politicianus_barack_obama CEO of on concept:ceoof?",
+      "gold_norms": [],
+      "pipeline": {
+        "ok_execute": true,
+        "validation_error": null,
+        "runtime_error": null,
+        "predicted_norms": [],
+        "scores": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "explorer": {
+        "skipped": false,
+        "entity_answers": [
+          "concept_politicianus_barack"
+        ],
+        "reasoning": "The triples include (2856, concept_politicianus_barack, concept:politicianusholdsoffice, 12111, concept_politicaloffice_potus) and related office triples, but no concept:ceoof triple for concept_politicianus_barack_obama.",
+        "triple_count": 400,
+        "scores": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        },
+        "predicted_norms": [
+          "barack"
+        ]
+      }
+    }
+  ]
+}

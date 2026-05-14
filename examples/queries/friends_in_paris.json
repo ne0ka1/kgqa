@@ -1,0 +1,17 @@
+{
+  "query": {
+    "op": "and",
+    "args": [
+      {
+        "op": "path",
+        "anchor": {"name": "alice"},
+        "relations": [{"name": "friend", "direction": "forward"}]
+      },
+      {
+        "op": "path",
+        "anchor": {"name": "paris"},
+        "relations": [{"name": "lives_in", "direction": "reverse"}]
+      }
+    ]
+  }
+}

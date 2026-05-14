@@ -1,0 +1,1589 @@
+{
+  "meta": {
+    "timestamp_utc": "2026-05-14T08:47:29.022052+00:00",
+    "kg_root": "/Users/kai/kg/KG_data/NELL-betae",
+    "qa_file": "/Users/kai/kg/eval/nell_betae_qa_pairs.json",
+    "llm_backend": "ollama",
+    "llm_model": "llama3.2:3b",
+    "llm_model_env": "gpt-5.4-mini",
+    "ollama_model_env": null,
+    "explorer_backend": "openai",
+    "explorer_model": "gpt-5.4-mini",
+    "explorer_entity_top_k": 32,
+    "explorer_relation_top_k": 12,
+    "explorer_max_triples": 400,
+    "explorer_api_base": "https://api.openai.com/v1",
+    "explorer_ollama_host": "http://127.0.0.1:11434"
+  },
+  "summary": {
+    "count": 30,
+    "pipeline_mean_f1": 0.8666666666666667,
+    "pipeline_execute_rate": 1.0,
+    "explorer_mean_f1": 0.9603096737840662,
+    "explorer_enabled": true
+  },
+  "rows": [
+    {
+      "id": 1,
+      "question": "What music genre is listed for concept_musicartist_whitesnake on concept:musicartistgenre?",
+      "gold_norms": [
+        "metal"
+      ],
+      "pipeline": {
+        "ok_execute": true,
+        "validation_error": null,
+        "runtime_error": null,
+        "predicted_norms": [
+          "metal"
+        ],
+        "scores": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "explorer": {
+        "skipped": false,
+        "entity_answers": [
+          "concept_musicgenre_metal"
+        ],
+        "reasoning": "The triple (4, concept_musicartist_whitesnake, concept:musicartistgenre, 5, concept_musicgenre_metal) directly lists the genre for concept_musicartist_whitesnake.",
+        "triple_count": 130,
+        "scores": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "predicted_norms": [
+          "metal"
+        ]
+      }
+    },
+    {
+      "id": 2,
+      "question": "Which music genres are listed for concept_musicartist_the_beatles on concept:musicartistgenre?",
+      "gold_norms": [
+        "classic rock",
+        "pop",
+        "rock"
+      ],
+      "pipeline": {
+        "ok_execute": true,
+        "validation_error": null,
+        "runtime_error": null,
+        "predicted_norms": [
+          "classic rock",
+          "pop",
+          "rock"
+        ],
+        "scores": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "explorer": {
+        "skipped": false,
+        "entity_answers": [
+          "concept_musicgenre_pop",
+          "concept_musicgenre_rock",
+          "concept_musicgenre_classic_rock"
+        ],
+        "reasoning": "The triples for concept_musicartist_the_beatles on concept:musicartistgenre list pop, rock, and classic rock.",
+        "triple_count": 96,
+        "scores": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "predicted_norms": [
+          "classic rock",
+          "pop",
+          "rock"
+        ]
+      }
+    },
+    {
+      "id": 3,
+      "question": "Which musicians are listed for concept_musicartist_the_beatles on concept:musicianinmusicartist_reverse?",
+      "gold_norms": [
+        "george harrison",
+        "john lennon",
+        "paul"
+      ],
+      "pipeline": {
+        "ok_execute": true,
+        "validation_error": null,
+        "runtime_error": null,
+        "predicted_norms": [
+          "george harrison",
+          "john lennon",
+          "paul"
+        ],
+        "scores": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "explorer": {
+        "skipped": false,
+        "entity_answers": [
+          "concept_musician_george_harrison",
+          "concept_musician_paul",
+          "concept_personeurope_john_lennon"
+        ],
+        "reasoning": "Used the three triples where concept_musicartist_the_beatles has relation concept:musicianinmusicartist_reverse to George Harrison, Paul, and John Lennon.",
+        "triple_count": 98,
+        "scores": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "predicted_norms": [
+          "george harrison",
+          "john lennon",
+          "paul"
+        ]
+      }
+    },
+    {
+      "id": 4,
+      "question": "Which musician is listed for concept_musicartist_led_zeppelin on concept:musicianinmusicartist_reverse?",
+      "gold_norms": [
+        "john bonham"
+      ],
+      "pipeline": {
+        "ok_execute": true,
+        "validation_error": null,
+        "runtime_error": null,
+        "predicted_norms": [
+          "john bonham"
+        ],
+        "scores": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "explorer": {
+        "skipped": false,
+        "entity_answers": [
+          "concept_musician_john_bonham"
+        ],
+        "reasoning": "The triple (10029, concept_musicartist_led_zeppelin, concept:musicianinmusicartist_reverse, 10028, concept_musician_john_bonham) directly links concept_musicartist_led_zeppelin to concept_musician_john_bonham.",
+        "triple_count": 124,
+        "scores": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "predicted_norms": [
+          "john bonham"
+        ]
+      }
+    },
+    {
+      "id": 5,
+      "question": "What latitude and longitude are listed for concept_visualizablething_jotter on concept:latitudelongitude?",
+      "gold_norms": [
+        "52.2166700000000,11.2666700000000"
+      ],
+      "pipeline": {
+        "ok_execute": true,
+        "validation_error": null,
+        "runtime_error": null,
+        "predicted_norms": [
+          "52.2166700000000,11.2666700000000"
+        ],
+        "scores": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "explorer": {
+        "skipped": false,
+        "entity_answers": [
+          "52.2166700000000,11.2666700000000"
+        ],
+        "reasoning": "The triple (2, concept_visualizablething_jotter, concept:latitudelongitude, 3, 52.2166700000000,11.2666700000000) gives the listed latitude and longitude for concept_visualizablething_jotter.",
+        "triple_count": 114,
+        "scores": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "predicted_norms": [
+          "52.2166700000000,11.2666700000000"
+        ]
+      }
+    },
+    {
+      "id": 6,
+      "question": "Which organizations does concept_journalist_maureen_dowd work for on concept:worksfor?",
+      "gold_norms": [
+        "new york times",
+        "times",
+        "york times"
+      ],
+      "pipeline": {
+        "ok_execute": true,
+        "validation_error": null,
+        "runtime_error": null,
+        "predicted_norms": [
+          "new york times",
+          "times",
+          "york times"
+        ],
+        "scores": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "explorer": {
+        "skipped": false,
+        "entity_answers": [
+          "concept_company_york_times",
+          "concept_musicartist_times",
+          "concept_website_new_york_times"
+        ],
+        "reasoning": "The triples show concept_journalist_maureen_dowd concept:worksfor concept_company_york_times, concept_musicartist_times, and concept_website_new_york_times.",
+        "triple_count": 130,
+        "scores": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "predicted_norms": [
+          "new york times",
+          "times",
+          "york times"
+        ]
+      }
+    },
+    {
+      "id": 7,
+      "question": "Which mammals are listed as mammalsuchasmammal neighbors of concept_mammal_lion?",
+      "gold_norms": [
+        "bear",
+        "black bear",
+        "bobcat",
+        "buffalo",
+        "cheetah",
+        "coyotes",
+        "fox",
+        "leopard",
+        "wolf"
+      ],
+      "pipeline": {
+        "ok_execute": true,
+        "validation_error": null,
+        "runtime_error": null,
+        "predicted_norms": [
+          "bear",
+          "black bear",
+          "bobcat",
+          "buffalo",
+          "cheetah",
+          "coyotes",
+          "fox",
+          "leopard",
+          "wolf"
+        ],
+        "scores": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "explorer": {
+        "skipped": false,
+        "entity_answers": [
+          "concept_mammal_buffalo",
+          "concept_mammal_leopard",
+          "concept_mammal_fox",
+          "concept_mammal_wolf",
+          "concept_mammal_bobcat",
+          "concept_mammal_coyotes",
+          "concept_mammal_black_bear",
+          "concept_mammal_bear",
+          "concept_mammal_cheetah"
+        ],
+        "reasoning": "Used the triples where concept_mammal_lion is linked by concept:mammalsuchasmammal to these tail entities, including both forward and reverse variants.",
+        "triple_count": 400,
+        "scores": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "predicted_norms": [
+          "bear",
+          "black bear",
+          "bobcat",
+          "buffalo",
+          "cheetah",
+          "coyotes",
+          "fox",
+          "leopard",
+          "wolf"
+        ]
+      }
+    },
+    {
+      "id": 8,
+      "question": "Which MLB teams are listed as playing against concept_sportsteam_arizona_diamond_backs on concept:teamplaysagainstteam?",
+      "gold_norms": [
+        "astros",
+        "chicago cubs",
+        "colorado rockies",
+        "florida marlins",
+        "former san francisco giants",
+        "houston astros",
+        "los angeles dodgers",
+        "louisville cardinals",
+        "new york giants",
+        "new york mets",
+        "phillies",
+        "red sox this season",
+        "reds",
+        "rockies",
+        "st louis cardinals",
+        "tampa bay devil rays",
+        "white sox",
+        "yankees"
+      ],
+      "pipeline": {
+        "ok_execute": true,
+        "validation_error": null,
+        "runtime_error": null,
+        "predicted_norms": [
+          "astros",
+          "chicago cubs",
+          "colorado rockies",
+          "florida marlins",
+          "former san francisco giants",
+          "houston astros",
+          "los angeles dodgers",
+          "louisville cardinals",
+          "new york giants",
+          "new york mets",
+          "phillies",
+          "red sox this season",
+          "reds",
+          "rockies",
+          "st louis cardinals",
+          "tampa bay devil rays",
+          "white sox",
+          "yankees"
+        ],
+        "scores": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "explorer": {
+        "skipped": false,
+        "entity_answers": [
+          "concept_sportsteam_florida_marlins",
+          "concept_sportsteam_red_sox_this_season",
+          "concept_sportsteam_rockies",
+          "concept_sportsteam_los_angeles_dodgers",
+          "concept_sportsteam_louisville_cardinals",
+          "concept_sportsteam_tampa_bay_devil_rays",
+          "concept_sportsteam_new_york_giants",
+          "concept_sportsteam_dodgers",
+          "concept_sportsteam_colorado_rockies",
+          "concept_sportsteam_chicago_cubs",
+          "concept_sportsteam_yankees",
+          "concept_sportsteam_former_san_francisco_giants",
+          "concept_sportsteam_white_sox",
+          "concept_sportsteam_reds",
+          "concept_sportsteam_astros",
+          "concept_sportsteam_houston_astros",
+          "concept_sportsteam_phillies",
+          "concept_sportsteam_st___louis_cardinals"
+        ],
+        "reasoning": "I used the triples where concept_sportsteam_arizona_diamond_backs is linked by concept:teamplaysagainstteam to each listed team, including both directions of the relation.",
+        "triple_count": 400,
+        "scores": {
+          "precision": 0.9444444444444444,
+          "recall": 0.9444444444444444,
+          "f1": 0.9444444444444444
+        },
+        "predicted_norms": [
+          "astros",
+          "chicago cubs",
+          "colorado rockies",
+          "dodgers",
+          "florida marlins",
+          "former san francisco giants",
+          "houston astros",
+          "los angeles dodgers",
+          "louisville cardinals",
+          "new york giants",
+          "phillies",
+          "red sox this season",
+          "reds",
+          "rockies",
+          "st louis cardinals",
+          "tampa bay devil rays",
+          "white sox",
+          "yankees"
+        ]
+      }
+    },
+    {
+      "id": 9,
+      "question": "Which city is concept_stadiumoreventvenue_arizona_diamondbacks in per concept:atlocation?",
+      "gold_norms": [
+        "phoenix"
+      ],
+      "pipeline": {
+        "ok_execute": true,
+        "validation_error": null,
+        "runtime_error": null,
+        "predicted_norms": [
+          "phoenix"
+        ],
+        "scores": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "explorer": {
+        "skipped": false,
+        "entity_answers": [
+          "concept_city_phoenix"
+        ],
+        "reasoning": "The triple (45705, concept_stadiumoreventvenue_arizona_diamondbacks, concept:atlocation, 5297, concept_city_phoenix) directly states the location city.",
+        "triple_count": 94,
+        "scores": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "predicted_norms": [
+          "phoenix"
+        ]
+      }
+    },
+    {
+      "id": 10,
+      "question": "Who is listed as the wife of concept_politicianus_barack_obama on concept:haswife?",
+      "gold_norms": [
+        "michelle obama"
+      ],
+      "pipeline": {
+        "ok_execute": true,
+        "validation_error": null,
+        "runtime_error": null,
+        "predicted_norms": [
+          "michelle obama"
+        ],
+        "scores": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "explorer": {
+        "skipped": false,
+        "entity_answers": [
+          "concept_female_michelle_obama"
+        ],
+        "reasoning": "The triple (113, concept_politicianus_barack_obama, concept:haswife, 6905, concept_female_michelle_obama) directly states the wife.",
+        "triple_count": 400,
+        "scores": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "predicted_norms": [
+          "michelle obama"
+        ]
+      }
+    },
+    {
+      "id": 11,
+      "question": "Which universities did concept_politicianus_barack_obama graduate from on concept:persongraduatedfromuniversity?",
+      "gold_norms": [
+        "harvard",
+        "harvard law",
+        "harvard law school",
+        "law school"
+      ],
+      "pipeline": {
+        "ok_execute": true,
+        "validation_error": null,
+        "runtime_error": null,
+        "predicted_norms": [
+          "harvard",
+          "harvard law",
+          "harvard law school",
+          "law school"
+        ],
+        "scores": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "explorer": {
+        "skipped": false,
+        "entity_answers": [
+          "concept_university_harvard",
+          "concept_university_law_school",
+          "concept_university_harvard_law",
+          "concept_university_harvard_law_school"
+        ],
+        "reasoning": "Used the four concept:persongraduatedfromuniversity triples for concept_politicianus_barack_obama and copied each tail_name exactly.",
+        "triple_count": 370,
+        "scores": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "predicted_norms": [
+          "harvard",
+          "harvard law",
+          "harvard law school",
+          "law school"
+        ]
+      }
+    },
+    {
+      "id": 12,
+      "question": "Which location is listed as the birthplace of concept_politicianus_barack_obama on concept:personborninlocation?",
+      "gold_norms": [
+        "hampshire"
+      ],
+      "pipeline": {
+        "ok_execute": true,
+        "validation_error": null,
+        "runtime_error": null,
+        "predicted_norms": [
+          "hampshire"
+        ],
+        "scores": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "explorer": {
+        "skipped": false,
+        "entity_answers": [
+          "concept_city_hampshire"
+        ],
+        "reasoning": "The triple (113, concept_politicianus_barack_obama, concept:personborninlocation, 2511, concept_city_hampshire) directly states the birthplace location.",
+        "triple_count": 390,
+        "scores": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "predicted_norms": [
+          "hampshire"
+        ]
+      }
+    },
+    {
+      "id": 13,
+      "question": "Which political offices does concept_politicianus_barack_obama hold on concept:politicianusholdsoffice?",
+      "gold_norms": [
+        "black president",
+        "commander",
+        "first black president",
+        "president",
+        "secretary",
+        "u s president",
+        "united states president",
+        "us president"
+      ],
+      "pipeline": {
+        "ok_execute": true,
+        "validation_error": null,
+        "runtime_error": null,
+        "predicted_norms": [
+          "black president",
+          "commander",
+          "first black president",
+          "president",
+          "secretary",
+          "u s president",
+          "united states president",
+          "us president"
+        ],
+        "scores": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "explorer": {
+        "skipped": false,
+        "entity_answers": [
+          "concept_politicaloffice_secretary",
+          "concept_politicaloffice_commander",
+          "concept_politicaloffice_president",
+          "concept_politicaloffice_us_president",
+          "concept_politicaloffice_u_s__president",
+          "concept_politicaloffice_black_president",
+          "concept_jobposition_first_black_president",
+          "concept_politicaloffice_united_states_president",
+          "concept_politicaloffice_senator",
+          "concept_politicaloffice_state_senate",
+          "concept_politicaloffice_vice_president"
+        ],
+        "reasoning": "Used the triples where concept_politicianus_barack_obama and related Barack Obama entities are linked by concept:politicianusholdsoffice or concept:politicianholdsoffice to these political office tails.",
+        "triple_count": 380,
+        "scores": {
+          "precision": 0.7272727272727273,
+          "recall": 1.0,
+          "f1": 0.8421052631578948
+        },
+        "predicted_norms": [
+          "black president",
+          "commander",
+          "first black president",
+          "president",
+          "secretary",
+          "senator",
+          "state senate",
+          "u s president",
+          "united states president",
+          "us president",
+          "vice president"
+        ]
+      }
+    },
+    {
+      "id": 14,
+      "question": "Which political groups is concept_politicianus_barack_obama a member of on concept:politicianusmemberofpoliticalgroup?",
+      "gold_norms": [
+        "house",
+        "the white house"
+      ],
+      "pipeline": {
+        "ok_execute": true,
+        "validation_error": null,
+        "runtime_error": null,
+        "predicted_norms": [
+          "house",
+          "the white house"
+        ],
+        "scores": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "explorer": {
+        "skipped": false,
+        "entity_answers": [
+          "concept_governmentorganization_house",
+          "concept_governmentorganization_the_white_house"
+        ],
+        "reasoning": "The triples with relation concept:politicianusmemberofpoliticalgroup link concept_politicianus_barack_obama to concept_governmentorganization_house and concept_governmentorganization_the_white_house.",
+        "triple_count": 384,
+        "scores": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "predicted_norms": [
+          "house",
+          "the white house"
+        ]
+      }
+    },
+    {
+      "id": 15,
+      "question": "Which book is listed as created by concept_politicianus_barack_obama on concept:agentcreated?",
+      "gold_norms": [
+        "the audacity of hope"
+      ],
+      "pipeline": {
+        "ok_execute": true,
+        "validation_error": null,
+        "runtime_error": null,
+        "predicted_norms": [
+          "the audacity of hope"
+        ],
+        "scores": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "explorer": {
+        "skipped": false,
+        "entity_answers": [
+          "concept_book_the_audacity_of_hope"
+        ],
+        "reasoning": "The triple (113, concept_politicianus_barack_obama, concept:agentcreated, 11660, concept_book_the_audacity_of_hope) directly states the book created by concept_politicianus_barack_obama.",
+        "triple_count": 366,
+        "scores": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "predicted_norms": [
+          "the audacity of hope"
+        ]
+      }
+    },
+    {
+      "id": 16,
+      "question": "Which locations does concept_politicianus_barack_obama represent on concept:politicianrepresentslocation?",
+      "gold_norms": [
+        "state",
+        "states",
+        "u s a",
+        "united states"
+      ],
+      "pipeline": {
+        "ok_execute": true,
+        "validation_error": null,
+        "runtime_error": null,
+        "predicted_norms": [
+          "state",
+          "states",
+          "u s a",
+          "united states"
+        ],
+        "scores": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "explorer": {
+        "skipped": false,
+        "entity_answers": [
+          "concept_stateorprovince_states",
+          "concept_river_state",
+          "concept_country_united_states",
+          "concept_country_u_s_a_"
+        ],
+        "reasoning": "Used the four concept:politicianrepresentslocation triples for concept_politicianus_barack_obama that point to these location entities.",
+        "triple_count": 400,
+        "scores": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "predicted_norms": [
+          "state",
+          "states",
+          "u s a",
+          "united states"
+        ]
+      }
+    },
+    {
+      "id": 17,
+      "question": "Which politicians are listed as endorsing concept_politicianus_barack_obama on concept:politicianusendorsedbypoliticianus_reverse?",
+      "gold_norms": [
+        "biden",
+        "bill clinton",
+        "candidate john mccain",
+        "clinton",
+        "gore",
+        "joe biden",
+        "john edwards",
+        "kennedy",
+        "mccain",
+        "mr mccain",
+        "nominee john mccain",
+        "republican candidate john mccain",
+        "republican nominee john mccain",
+        "republican presidential candidate john mccain",
+        "republican presidential nominee john mccain",
+        "rodham clinton",
+        "sen hillary clinton",
+        "senator clinton",
+        "senator hillary clinton",
+        "senator hillary rodham clinton",
+        "senator john mccain"
+      ],
+      "pipeline": {
+        "ok_execute": true,
+        "validation_error": null,
+        "runtime_error": null,
+        "predicted_norms": [
+          "biden",
+          "bill clinton",
+          "candidate john mccain",
+          "clinton",
+          "gore",
+          "joe biden",
+          "john edwards",
+          "kennedy",
+          "mccain",
+          "mr mccain",
+          "nominee john mccain",
+          "republican candidate john mccain",
+          "republican nominee john mccain",
+          "republican presidential candidate john mccain",
+          "republican presidential nominee john mccain",
+          "rodham clinton",
+          "sen hillary clinton",
+          "senator clinton",
+          "senator hillary clinton",
+          "senator hillary rodham clinton",
+          "senator john mccain"
+        ],
+        "scores": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "explorer": {
+        "skipped": false,
+        "entity_answers": [
+          "concept_politicianus_caroline_kennedy",
+          "concept_politicianus_rodham_clinton",
+          "concept_politicianus_hillary_clinton",
+          "concept_politicianus_john_edwards",
+          "concept_politicianus_kennedy",
+          "concept_politicianus_george_w__bush",
+          "concept_politicianus_al_gore",
+          "concept_politicianus_joe_biden",
+          "concept_politicianus_chris_dodd",
+          "concept_politicianus_palin",
+          "concept_politicianus_biden",
+          "concept_politician_clinton",
+          "concept_politicianus_senator_john_mccain",
+          "concept_politicianus_bush",
+          "concept_politicianus_gore",
+          "concept_politicianus_mr__mccain",
+          "concept_politicianus_republican_nominee_john_mccain",
+          "concept_politicianus_republican_candidate_john_mccain",
+          "concept_politicianus_republican_presidential_nominee_john_mccain",
+          "concept_politicianus_republican_presidential_candidate_john_mccain"
+        ],
+        "reasoning": "I used the triples where concept_politicianus_barack_obama is linked by concept:politicianusendorsedbypoliticianus_reverse to these politician names.",
+        "triple_count": 372,
+        "scores": {
+          "precision": 0.65,
+          "recall": 0.6190476190476191,
+          "f1": 0.6341463414634146
+        },
+        "predicted_norms": [
+          "al gore",
+          "biden",
+          "bush",
+          "caroline kennedy",
+          "chris dodd",
+          "clinton",
+          "george w bush",
+          "gore",
+          "hillary clinton",
+          "joe biden",
+          "john edwards",
+          "kennedy",
+          "mr mccain",
+          "palin",
+          "republican candidate john mccain",
+          "republican nominee john mccain",
+          "republican presidential candidate john mccain",
+          "republican presidential nominee john mccain",
+          "rodham clinton",
+          "senator john mccain"
+        ]
+      }
+    },
+    {
+      "id": 18,
+      "question": "Which politicians did concept_politicianus_barack_obama endorse on concept:politicianusendorsedbypoliticianus?",
+      "gold_norms": [
+        "al gore",
+        "biden",
+        "bush",
+        "caroline kennedy",
+        "chris dodd",
+        "clinton",
+        "george w bush",
+        "gore",
+        "hillary clinton",
+        "joe biden",
+        "john edwards",
+        "kennedy",
+        "palin",
+        "rodham clinton",
+        "senator john mccain"
+      ],
+      "pipeline": {
+        "ok_execute": true,
+        "validation_error": null,
+        "runtime_error": null,
+        "predicted_norms": [
+          "al gore",
+          "biden",
+          "bush",
+          "caroline kennedy",
+          "chris dodd",
+          "clinton",
+          "george w bush",
+          "gore",
+          "hillary clinton",
+          "joe biden",
+          "john edwards",
+          "kennedy",
+          "palin",
+          "rodham clinton",
+          "senator john mccain"
+        ],
+        "scores": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "explorer": {
+        "skipped": false,
+        "entity_answers": [
+          "concept_politicianus_caroline_kennedy",
+          "concept_politicianus_rodham_clinton",
+          "concept_politicianus_hillary_clinton",
+          "concept_politicianus_kennedy",
+          "concept_politicianus_chris_dodd",
+          "concept_politicianus_john_edwards",
+          "concept_politicianus_al_gore",
+          "concept_politicianus_senator_john_mccain",
+          "concept_politicianus_george_w__bush",
+          "concept_politicianus_palin",
+          "concept_politician_clinton",
+          "concept_politicianus_joe_biden",
+          "concept_politicianus_gore",
+          "concept_politicianus_biden"
+        ],
+        "reasoning": "Used the triples where concept_politicianus_barack_obama is the head of concept:politicianusendorsedbypoliticianus and collected all tail entity names from those lines.",
+        "triple_count": 378,
+        "scores": {
+          "precision": 1.0,
+          "recall": 0.9333333333333333,
+          "f1": 0.9655172413793104
+        },
+        "predicted_norms": [
+          "al gore",
+          "biden",
+          "caroline kennedy",
+          "chris dodd",
+          "clinton",
+          "george w bush",
+          "gore",
+          "hillary clinton",
+          "joe biden",
+          "john edwards",
+          "kennedy",
+          "palin",
+          "rodham clinton",
+          "senator john mccain"
+        ]
+      }
+    },
+    {
+      "id": 19,
+      "question": "Who is listed as the author of concept_book_the_audacity_of_hope on concept:agentcreated (subject side)?",
+      "gold_norms": [
+        "barack obama"
+      ],
+      "pipeline": {
+        "ok_execute": true,
+        "validation_error": null,
+        "runtime_error": null,
+        "predicted_norms": [],
+        "scores": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "explorer": {
+        "skipped": false,
+        "entity_answers": [
+          "concept_politicianus_barack_obama"
+        ],
+        "reasoning": "The triple (113, concept_politicianus_barack_obama, concept:agentcreated, 11660, concept_book_the_audacity_of_hope) states that concept_politicianus_barack_obama is the subject-side creator of concept_book_the_audacity_of_hope.",
+        "triple_count": 88,
+        "scores": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "predicted_norms": [
+          "barack obama"
+        ]
+      }
+    },
+    {
+      "id": 20,
+      "question": "Which music artist is concept_musician_george_harrison listed under on concept:musicianinmusicartist?",
+      "gold_norms": [
+        "beatles",
+        "the beatles"
+      ],
+      "pipeline": {
+        "ok_execute": true,
+        "validation_error": null,
+        "runtime_error": null,
+        "predicted_norms": [],
+        "scores": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "explorer": {
+        "skipped": false,
+        "entity_answers": [
+          "concept_musicartist_beatles",
+          "concept_musicartist_the_beatles"
+        ],
+        "reasoning": "The triples show concept_musician_george_harrison linked by concept:musicianinmusicartist to concept_musicartist_beatles and concept_musicartist_the_beatles.",
+        "triple_count": 102,
+        "scores": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "predicted_norms": [
+          "beatles",
+          "the beatles"
+        ]
+      }
+    },
+    {
+      "id": 21,
+      "question": "Which mammals are listed as mammalsuchasmammal neighbors of concept_mammal_fox?",
+      "gold_norms": [
+        "bear"
+      ],
+      "pipeline": {
+        "ok_execute": true,
+        "validation_error": null,
+        "runtime_error": null,
+        "predicted_norms": [
+          "bear"
+        ],
+        "scores": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "explorer": {
+        "skipped": false,
+        "entity_answers": [
+          "concept_mammal_lion",
+          "concept_mammal_bear",
+          "concept_mammal_deer"
+        ],
+        "reasoning": "The triples show concept_mammal_fox connected by concept:mammalsuchasmammal to concept_mammal_lion, concept_mammal_bear, and concept_mammal_deer (including reverse-direction triples).",
+        "triple_count": 400,
+        "scores": {
+          "precision": 0.3333333333333333,
+          "recall": 1.0,
+          "f1": 0.5
+        },
+        "predicted_norms": [
+          "bear",
+          "deer",
+          "lion"
+        ]
+      }
+    },
+    {
+      "id": 22,
+      "question": "Which sport does concept_sportsteam_houston_astros play on concept:teamplayssport?",
+      "gold_norms": [
+        "baseball"
+      ],
+      "pipeline": {
+        "ok_execute": true,
+        "validation_error": null,
+        "runtime_error": null,
+        "predicted_norms": [
+          "baseball"
+        ],
+        "scores": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "explorer": {
+        "skipped": false,
+        "entity_answers": [
+          "concept_sport_baseball"
+        ],
+        "reasoning": "The triple (3976, concept_sportsteam_houston_astros, concept:teamplayssport, 78, concept_sport_baseball) directly states the sport.",
+        "triple_count": 400,
+        "scores": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "predicted_norms": [
+          "baseball"
+        ]
+      }
+    },
+    {
+      "id": 23,
+      "question": "Which league is concept_sportsteam_houston_astros in on concept:teamplaysinleague?",
+      "gold_norms": [
+        "mlb"
+      ],
+      "pipeline": {
+        "ok_execute": true,
+        "validation_error": null,
+        "runtime_error": null,
+        "predicted_norms": [
+          "mlb"
+        ],
+        "scores": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "explorer": {
+        "skipped": false,
+        "entity_answers": [
+          "concept_sportsleague_mlb"
+        ],
+        "reasoning": "The triple (3976, concept_sportsteam_houston_astros, concept:teamplaysinleague, 428, concept_sportsleague_mlb) directly states the league.",
+        "triple_count": 224,
+        "scores": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "predicted_norms": [
+          "mlb"
+        ]
+      }
+    },
+    {
+      "id": 24,
+      "question": "Which rivers are listed for concept_city_new_york on concept:cityliesonriver?",
+      "gold_norms": [
+        "bronx",
+        "east river",
+        "grand",
+        "hudson",
+        "mohawk",
+        "niagara",
+        "susquehanna"
+      ],
+      "pipeline": {
+        "ok_execute": true,
+        "validation_error": null,
+        "runtime_error": null,
+        "predicted_norms": [
+          "bronx",
+          "east river",
+          "grand",
+          "hudson",
+          "mohawk",
+          "niagara",
+          "susquehanna"
+        ],
+        "scores": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "explorer": {
+        "skipped": false,
+        "entity_answers": [
+          "concept_river_bronx",
+          "concept_river_mohawk",
+          "concept_river_hudson",
+          "concept_river_niagara",
+          "concept_river_east_river",
+          "concept_river_susquehanna"
+        ],
+        "reasoning": "Used the six triples where concept_city_new_york has relation concept:cityliesonriver to those river entities; concept_attraction_grand is not a river.",
+        "triple_count": 400,
+        "scores": {
+          "precision": 1.0,
+          "recall": 0.8571428571428571,
+          "f1": 0.923076923076923
+        },
+        "predicted_norms": [
+          "bronx",
+          "east river",
+          "hudson",
+          "mohawk",
+          "niagara",
+          "susquehanna"
+        ]
+      }
+    },
+    {
+      "id": 25,
+      "question": "Which music genres are listed for concept_musicartist_zeppelin on concept:musicartistgenre?",
+      "gold_norms": [
+        "album",
+        "blues",
+        "classic rock",
+        "covers",
+        "favorite bands",
+        "hard rock",
+        "heavy metal",
+        "metal",
+        "performance",
+        "rock",
+        "rock bands",
+        "rock music"
+      ],
+      "pipeline": {
+        "ok_execute": true,
+        "validation_error": null,
+        "runtime_error": null,
+        "predicted_norms": [
+          "album",
+          "blues",
+          "classic rock",
+          "covers",
+          "favorite bands",
+          "hard rock",
+          "heavy metal",
+          "metal",
+          "performance",
+          "rock",
+          "rock bands",
+          "rock music"
+        ],
+        "scores": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "explorer": {
+        "skipped": false,
+        "entity_answers": [
+          "concept_musicgenre_rock",
+          "concept_musicgenre_album",
+          "concept_musicgenre_blues",
+          "concept_musicgenre_metal",
+          "concept_musicgenre_covers",
+          "concept_musicgenre_hard_rock",
+          "concept_musicgenre_rock_music",
+          "concept_musicgenre_rock_bands",
+          "concept_musicgenre_performance",
+          "concept_musicgenre_heavy_metal",
+          "concept_musicgenre_classic_rock",
+          "concept_musicgenre_favorite_bands"
+        ],
+        "reasoning": "Used the 12 triples where concept_musicartist_zeppelin has relation concept:musicartistgenre to each listed tail entity.",
+        "triple_count": 148,
+        "scores": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "predicted_norms": [
+          "album",
+          "blues",
+          "classic rock",
+          "covers",
+          "favorite bands",
+          "hard rock",
+          "heavy metal",
+          "metal",
+          "performance",
+          "rock",
+          "rock bands",
+          "rock music"
+        ]
+      }
+    },
+    {
+      "id": 26,
+      "question": "Which teams are listed as playing in concept_city_new_york on concept:teamplaysincity_reverse?",
+      "gold_norms": [
+        "american academy of dramatic arts",
+        "american musical and dramatic academy",
+        "baruch college",
+        "borough of manhattan community college",
+        "brooklyn college",
+        "city college of san francisco",
+        "hofstra university",
+        "hunter college",
+        "lehman college",
+        "new school university",
+        "new york university",
+        "parsons school of design",
+        "queens college",
+        "wesleyan university",
+        "yeshiva university"
+      ],
+      "pipeline": {
+        "ok_execute": true,
+        "validation_error": null,
+        "runtime_error": null,
+        "predicted_norms": [
+          "american academy of dramatic arts",
+          "american musical and dramatic academy",
+          "baruch college",
+          "borough of manhattan community college",
+          "brooklyn college",
+          "city college of san francisco",
+          "hofstra university",
+          "hunter college",
+          "lehman college",
+          "new school university",
+          "new york university",
+          "parsons school of design",
+          "queens college",
+          "wesleyan university",
+          "yeshiva university"
+        ],
+        "scores": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "explorer": {
+        "skipped": false,
+        "entity_answers": [
+          "concept_sportsteam_new_york_university",
+          "concept_sportsteam_hofstra_university",
+          "concept_sportsteam_yeshiva_university",
+          "concept_sportsteam_wesleyan_university",
+          "concept_sportsteam_borough_of_manhattan_community_college",
+          "concept_sportsteam_queens_college",
+          "concept_sportsteam_new_school_university",
+          "concept_sportsteam_hunter_college",
+          "concept_sportsteam_lehman_college",
+          "concept_sportsteam_baruch_college",
+          "concept_sportsteam_city_college_of_san_francisco",
+          "concept_sportsteam_brooklyn_college",
+          "concept_sportsteam_parsons_school_of_design",
+          "concept_sportsteam_american_musical_and_dramatic_academy",
+          "concept_sportsteam_american_academy_of_dramatic_arts"
+        ],
+        "reasoning": "Used the triples where concept_city_new_york has concept:teamplaysincity_reverse links to each listed concept_sportsteam_* entity.",
+        "triple_count": 400,
+        "scores": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "predicted_norms": [
+          "american academy of dramatic arts",
+          "american musical and dramatic academy",
+          "baruch college",
+          "borough of manhattan community college",
+          "brooklyn college",
+          "city college of san francisco",
+          "hofstra university",
+          "hunter college",
+          "lehman college",
+          "new school university",
+          "new york university",
+          "parsons school of design",
+          "queens college",
+          "wesleyan university",
+          "yeshiva university"
+        ]
+      }
+    },
+    {
+      "id": 27,
+      "question": "Which radio stations are listed for concept_city_new_york on concept:radiostationincity_reverse?",
+      "gold_norms": [
+        "wabc",
+        "wbai",
+        "wbai fm",
+        "wcbs tv",
+        "wfan",
+        "wjz",
+        "wor"
+      ],
+      "pipeline": {
+        "ok_execute": true,
+        "validation_error": null,
+        "runtime_error": null,
+        "predicted_norms": [
+          "wabc",
+          "wbai",
+          "wbai fm",
+          "wcbs tv",
+          "wfan",
+          "wjz",
+          "wor"
+        ],
+        "scores": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "explorer": {
+        "skipped": false,
+        "entity_answers": [
+          "concept_radiostation_wor",
+          "concept_radiostation_wcbs_tv",
+          "concept_radiostation_wjz",
+          "concept_radiostation_wbai",
+          "concept_radiostation_wabc",
+          "concept_radiostation_wfan",
+          "concept_radiostation_wbai_fm"
+        ],
+        "reasoning": "Used the seven triples where concept_city_new_york has relation concept:radiostationincity_reverse to those radio station entities.",
+        "triple_count": 400,
+        "scores": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "predicted_norms": [
+          "wabc",
+          "wbai",
+          "wbai fm",
+          "wcbs tv",
+          "wfan",
+          "wjz",
+          "wor"
+        ]
+      }
+    },
+    {
+      "id": 28,
+      "question": "Who is listed as the husband of concept_female_michelle_obama on concept:haswife (subject side)?",
+      "gold_norms": [
+        "barack obama"
+      ],
+      "pipeline": {
+        "ok_execute": true,
+        "validation_error": null,
+        "runtime_error": null,
+        "predicted_norms": [],
+        "scores": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "explorer": {
+        "skipped": false,
+        "entity_answers": [
+          "concept_politicianus_barack_obama"
+        ],
+        "reasoning": "The triple (6905, concept_female_michelle_obama, concept:hashusband, 113, concept_politicianus_barack_obama) states that concept_politicianus_barack_obama is Michelle Obama’s husband.",
+        "triple_count": 90,
+        "scores": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "predicted_norms": [
+          "barack obama"
+        ]
+      }
+    },
+    {
+      "id": 29,
+      "question": "Which company is concept_ceo_tim_cook CEO of on concept:ceoof?",
+      "gold_norms": [
+        "apple"
+      ],
+      "pipeline": {
+        "ok_execute": true,
+        "validation_error": null,
+        "runtime_error": null,
+        "predicted_norms": [
+          "astros",
+          "chicago cubs",
+          "colorado rockies",
+          "florida marlins",
+          "former san francisco giants",
+          "houston astros",
+          "los angeles dodgers",
+          "louisville cardinals",
+          "new york giants",
+          "new york mets",
+          "phillies",
+          "red sox this season",
+          "reds",
+          "rockies",
+          "st louis cardinals",
+          "tampa bay devil rays",
+          "white sox",
+          "yankees"
+        ],
+        "scores": {
+          "precision": 0.0,
+          "recall": 0.0,
+          "f1": 0.0
+        }
+      },
+      "explorer": {
+        "skipped": false,
+        "entity_answers": [
+          "concept_biotechcompany_apple"
+        ],
+        "reasoning": "The triple (23324, concept_ceo_tim_cook, concept:ceoof, 2775, concept_biotechcompany_apple) directly states that concept_ceo_tim_cook is CEO of concept_biotechcompany_apple.",
+        "triple_count": 148,
+        "scores": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "predicted_norms": [
+          "apple"
+        ]
+      }
+    },
+    {
+      "id": 30,
+      "question": "Which hotel does concept_politicianus_barack_obama control on concept:agentcontrols?",
+      "gold_norms": [
+        "white"
+      ],
+      "pipeline": {
+        "ok_execute": true,
+        "validation_error": null,
+        "runtime_error": null,
+        "predicted_norms": [
+          "white"
+        ],
+        "scores": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        }
+      },
+      "explorer": {
+        "skipped": false,
+        "entity_answers": [
+          "concept_hotel_white"
+        ],
+        "reasoning": "The triple (113, concept_politicianus_barack_obama, concept:agentcontrols, 6236, concept_hotel_white) directly states that Barack Obama controls concept_hotel_white.",
+        "triple_count": 362,
+        "scores": {
+          "precision": 1.0,
+          "recall": 1.0,
+          "f1": 1.0
+        },
+        "predicted_norms": [
+          "white"
+        ]
+      }
+    }
+  ]
+}
